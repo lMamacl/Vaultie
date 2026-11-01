@@ -8,3 +8,7 @@
 	path = labs/projects/pi-wo
 	url = https://github.com/pawjjs/pi-wo.git
 	branch = develop
+[submodule "labs/projects/Rejoltance"]
+	path = labs/projects/Rejoltance
+	url = https://github.com/lMamacl/Rejoltance.git
+	branch = develop
